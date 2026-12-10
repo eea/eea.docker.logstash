@@ -1,4 +1,4 @@
-FROM logstash:7.16.1
+FROM logstash:8.19.26
 
 ADD ./docker_start.sh /
 
